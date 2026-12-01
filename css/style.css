@@ -1,77 +1,102 @@
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    body {
-        font-family: Arial,sans-serif;
-        background-color: #f5f1f1;
-        color: #010130;
-    }
+body {
+  font-family: Arial,sans-serif;
+  background-color: #f5f1f1;
+  color: #010130;
+}
 
-    header {
-        background: linear-gradient(135deg, #010130), #03036d;
-        color: #f5f1f1;
-        padding: 20px;
-        display: flex;
-        justify-content: space-between;
-        gap: 20px;
-    }
+header {
+  background: linear-gradient(135deg, #020236, #040479);
+  color: #f5f1f1;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
 
-    header h2 {
-        color: #f5f1f1;
-        font-size: 24px;
-    }
+header h2 {
+  color: #f5f1f1;
+  font-size: 24px;
+}
 
-    header span {
-        color: #D75413;
-    }
+header span {
+  color: #D75413;
+}
 
-    nav {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 30px;
-        font-weight: bold;
-    }
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-weight: bold;
+}
 
-    nav a {
-        text-decoration: none;
-        color: #f5f1f1;
-    }
+nav a {
+  text-decoration: none;
+  color: #f5f1f1;
+}
 
-    nav a:hover {
-        color: #D75413;
-    }
+nav a:hover {
+  color: #D75413;
+}
 
 
-    .oferta {
-      background:  #950606;
-      color: #ffffff;
-      padding: 5px;
-      font-size: 13px;
-    }
+.oferta {
+  background:  #950606;
+  color: #ffffff;
+  padding: 5px;
+  font-size: 13px;
+}
 
-    .oferta p {
-      animation: oferta 11s linear infinite;
-      font-weight: bold;
-    }
+/* Animação da seção oferta */
 
-    @keyframes oferta {
-      from {
-        transform: translateX(1500px);
-      }
+.oferta p {
+  animation: oferta 15s linear infinite;
+  font-weight: bold;
+}
+
+@keyframes oferta {
+  from {
+    transform: translateX(1500px);
+  }
       
-      to {
-        transform: translateX(-500px);
-      }
+  to {
+    transform: translateX(-500px);
+  }
       
-    }
-
-    
+}
 
 
+.banner {
+  position: relative;
+  background: linear-gradient(120deg, #020236, #040479);
+  color: #f5f1f1;
+  display: flex;
+  padding: 50px;
+  gap: 60px;
+}
+
+.banner h4 {
+  padding-bottom: 10px;
+  color: #D75413;
+}
+
+.banner h2 {
+  padding-bottom: 5px;
+}
+
+.banner p {
+  padding-bottom: 15px;
+}
+
+.banner button {
+  position: absolute;
+}
 
 
 
