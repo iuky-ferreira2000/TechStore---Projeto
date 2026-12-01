@@ -154,15 +154,16 @@ nav a:hover {
 /* produtos cards */
 
 
-.produto h3 {
+.titulo h3 {
   color: #D75413;
   text-align: center;
-  padding: 40px;
+  padding: 15px;
 }
 
-.produto p {
+.titulo p {
   text-align: center;
   color: #040479;
+  padding-bottom: 20px;
 }
 
 .produto h4 {
