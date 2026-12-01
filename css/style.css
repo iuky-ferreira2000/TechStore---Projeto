@@ -170,7 +170,7 @@ nav a:hover {
 .produto {
   background: linear-gradient(120deg, #020236, #040479);
   display: flex;
-  padding: 20px;
+  padding: 30px;
   justify-content: center;
   align-items: center;
   gap: 20px;
@@ -251,6 +251,55 @@ nav a:hover {
 }
 
 
+.qdd {
+  display: flex;
+  padding: 30px;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cards2 {
+  position: relative;
+  background: #020236;
+  color: #f5f1f1;
+  text-align: center;
+  display: block;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  width: 350px;
+  height: 200px;
+  border-radius: 15px;
+}
+
+.fa-solid {
+  transform: scale(1.5);
+  transition: all 1.5s ease;
+}
+
+.cards2:hover .fa-truck-fast{
+  transform:  translateX(70px) scale(1.5);
+}
+
+.cards2:hover .fa-lock{
+  transform:  scale(2);
+}
+
+.cards2:hover .fa-handshake{
+  transform: scale(2) rotatey(360deg);
+}
+
+.cards2 h4 {
+  padding: 10px ;
+  padding-bottom: 30px;
+}
+
+.cards2 p {
+  padding: 10px ;
+  padding-top: 30px;
+}
 
 
 
