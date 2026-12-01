@@ -129,6 +129,7 @@ nav a:hover {
 .banner button:hover {
   transform: scale(1.1);
   box-shadow: 0 1px 20px  #950606;
+  cursor: pointer;
 }
 
 .banner img {
@@ -166,17 +167,93 @@ nav a:hover {
   padding-bottom: 20px;
 }
 
-.produto h4 {
-  text-align: center;
-  color: #040479;
-  font-weight: bold;
+.produto {
+  background: linear-gradient(120deg, #020236, #040479);
+  display: flex;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .cards {
-  background: #D75413;
-
-
+  position: relative;
+  background: #ffffff;
+  text-align: center;
+  display: block;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  width: 350px;
+  height: 430px;
+  transition: all 0.5s ease;
+  border-radius: 15px;
 }
+
+.cards:hover {
+  box-shadow: 0 1px 20px #17045a;
+  transform: scale(1.03);
+}
+
+.cards h4 {
+  text-align: center;
+  color: #D75413;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.cards p {
+  padding: 15px;
+  color: #010130;
+}
+
+.cards h5 {
+  padding: 5px;
+  margin-bottom: 10px;
+  color: #010130;
+  font-size: 20px;
+}
+
+.cards span {
+  padding: 15px;
+  color: #010130;
+  font-size: 20px;
+}
+
+.cards button {
+  background: linear-gradient(135deg, #D75413, #a52b06);
+  color: #f5f1f1;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.5s ease;
+}
+
+.cards button:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.desc {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #d40f0f;
+  color: #f5f1f1;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.cards img {
+  width: 150px;
+}
+
+
+
+
+
 
 .fixed {
   position: fixed;
