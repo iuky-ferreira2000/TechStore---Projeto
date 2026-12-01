@@ -11,6 +11,9 @@ body {
 }
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   background: linear-gradient(135deg, #020236, #040479);
   color: #f5f1f1;
   padding: 20px;
@@ -26,6 +29,14 @@ header h2 {
 
 header span {
   color: #D75413;
+}
+
+header article {
+  transition: transform 0.5s ease;
+}
+
+header article:hover {
+  transform: scale(1.5) rotate(-30deg);
 }
 
 nav {
@@ -45,6 +56,7 @@ nav a:hover {
   color: #D75413;
 }
 
+/* Seção oferta */
 
 .oferta {
   background:  #950606;
@@ -56,21 +68,22 @@ nav a:hover {
 /* Animação da seção oferta */
 
 .oferta p {
-  animation: oferta 15s linear infinite;
+  animation: oferta 14s linear infinite;
   font-weight: bold;
 }
 
 @keyframes oferta {
   from {
-    transform: translateX(1500px);
+    transform: translateX(100%);
   }
       
   to {
-    transform: translateX(-500px);
+    transform: translateX(-100%);
   }
       
 }
 
+/* banner */
 
 .banner {
   position: relative;
@@ -87,7 +100,8 @@ nav a:hover {
 }
 
 .banner h2 {
-  padding-bottom: 5px;
+  font-size: 36px;
+  padding-bottom: 10px;
 }
 
 .banner p {
@@ -95,7 +109,19 @@ nav a:hover {
 }
 
 .banner button {
-  position: absolute;
+  background: linear-gradient(135deg, #D75413, #a52b06);
+  color: #f5f1f1;
+  margin-top: 30px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 1s ease;
+}
+
+.banner button:hover {
+  background: linear-gradient(180deg, #D75413 , #a52b06);
+  transform: scale(1.1);
 }
 
 
